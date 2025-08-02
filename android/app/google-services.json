@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "473957720761",
+    "project_id": "fir-login-2972e",
+    "storage_bucket": "fir-login-2972e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:473957720761:android:f21affffc10f227239f168",
+        "android_client_info": {
+          "package_name": "com.example.loginemailid"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4PXtkVhbyKi6ySs_dgQQuIoFwtgj82_0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:473957720761:android:fef9636717473aa939f168",
+        "android_client_info": {
+          "package_name": "com.example.loginfbnormal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4PXtkVhbyKi6ySs_dgQQuIoFwtgj82_0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
